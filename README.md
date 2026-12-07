@@ -4,7 +4,7 @@
 This repository contains solutions to five HackerRank algorithmic problem-solving challenges implemented using the C programming language.
 
 ## HackerRank Profile
-Add your public HackerRank profile link here.
+https://www.hackerrank.com/profile/srushtimelliker1
 
 ## Problems Solved
 
@@ -34,3 +34,4 @@ C Programming
 
 ## Author
 Srushti Mellikeri
+
